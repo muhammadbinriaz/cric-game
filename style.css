@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: general sans;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.heading {
+  padding: 1.5rem;
+  background-color: rgb(174, 18, 235);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.score {
+  margin: 30px;
+  font-size: 30px;
+}
+.my-btn {
+  margin: 0 30px;
+  padding: 15px;
+  color: #fff;
+  font-size: 20px;
+  background-color: rgb(18, 181, 18);
+  border-radius: 10px;
+  border: 1px solid rgb(2, 46, 2);
+}
+
+.my-btn:active {
+  background-color: rgb(24, 110, 5);
+}
+.endscore {
+  margin: 30px 30px;
+}
+
+.comscore {
+  margin: 30px;
+  font-size: 30px;
+}
+.commy-btn {
+  margin: 0 30px;
+  padding: 15px;
+  color: #fff;
+  font-size: 20px;
+  background-color: rgb(18, 181, 18);
+  border-radius: 10px;
+  border: 1px solid rgb(2, 46, 2);
+}
+
+.commy-btn:active {
+  background-color: rgb(24, 110, 5);
+}
+.comendscore {
+  margin: 30px 30px;
+}
+
+.result {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.reset {
+    background-color: red;
+    margin: 30px;
+    padding: 15px;
+    font-size: 20px;
+    border: 1px solid maroon;
+    border-radius: 20px;
+    color: #fff;
+}
+
+.reset:active {
+    background-color: crimson;
+}
